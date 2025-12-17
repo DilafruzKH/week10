@@ -39,6 +39,9 @@ shipment_list = [
     "Chicago|Box105|45",
     "New York|Box106|10"
 ]  
+a = (group_packages(shipment_list))
+print(calculate_truck_loads(a))
+
            
            
            
@@ -49,3 +52,4 @@ shipment_list = [
 
 
     
+
